@@ -48,7 +48,7 @@ Depending on the project, dashboards are created using:
 
 If you would like the editable dashboard template, source file, or have any questions regarding any dashboard, feel free to contact me.
 
-**Email:** your-email@example.com
+**Email:** sdjobymail@gmail.com
 
 Please mention the dashboard name in your email so I can assist you more quickly.
 
